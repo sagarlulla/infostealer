@@ -1,0 +1,4 @@
+﻿  decrypter.cpp
+C:\Users\sagar\source\repos\infostealer\infostealer\decrypter.cpp(109,50): warning C4244: 'argument': conversion from 'SIZE_T' to 'ULONG', possible loss of data
+C:\Users\sagar\source\repos\infostealer\infostealer\decrypter.cpp(118,50): warning C4244: 'argument': conversion from 'SIZE_T' to 'ULONG', possible loss of data
+  infostealer.vcxproj -> C:\Users\sagar\source\repos\infostealer\x64\Debug\infostealer.exe
